@@ -264,6 +264,10 @@
     }
 
     .birthday-reveal {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: min(100%, 1000px);
       max-width: 1000px;
       margin: 0;
       color: #c74680;
@@ -273,13 +277,13 @@
       text-wrap: balance;
       text-shadow: 0 3px 0 #fff, 0 8px 24px #d458914d;
       opacity: 0;
-      transform: translateY(28px) scale(.92);
+      transform: translate(-50%, calc(-50% + 28px)) scale(.92);
       transition: opacity 900ms ease, transform 900ms cubic-bezier(.2, .8, .2, 1);
     }
 
     .birthday-reveal.is-visible {
       opacity: 1;
-      transform: translateY(0) scale(1);
+      transform: translate(-50%, -50%) scale(1);
     }
 
     .quiz-start,
